@@ -7,7 +7,7 @@ Operating Systems at the University of Tehran.
 
 ### Laboratory Projects
 - Lab 01: Introduction to xv6
-- Lab 02: Coming soon
+- Lab 02: System Calls in xv6
 - Lab 03: Process Scheduling
 - Lab 04: Synchronization
 
