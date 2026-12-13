@@ -1,0 +1,21 @@
+[father] pipes created. forking processes... 
+[Father] Reading results:
+[Stage 1] Process started.
+[Stage 3] Process started.
+1,780.414836
+2,1121.564904
+3,1042.793413
+4,716.692159
+5,914.298148
+6,929.653285
+7,652.500022
+8,986.490713
+
+... output excerpt omitted ...
+
+49996,829.013657
+49997,902.772915
+49998,393.002717
+49999,964.293052
+50000,1169.534563
+[Father] All stages completed. Cleaning up...

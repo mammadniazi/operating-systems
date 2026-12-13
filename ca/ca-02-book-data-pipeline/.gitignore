@@ -1,0 +1,11 @@
+# Build outputs
+/main
+/stage1
+/stage2
+/stage3
+*.o
+*.out
+core
+core.*
+
+# Temporary FIFO files created at runtime
