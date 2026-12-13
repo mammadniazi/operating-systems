@@ -1,0 +1,5 @@
+/ghost_chat
+/.ghost_session
+/.ghost_history
+/core
+core.*

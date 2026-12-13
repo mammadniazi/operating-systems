@@ -12,7 +12,7 @@ Operating Systems at the University of Tehran.
 - Lab 04: Synchronization
 
 ### Computer Assignments
-- CA 01: Linux System Calls
+- CA 01: System Calls - Ghost Chat
 - CA 02: Process Pipeline
 - CA 03: Cloud Resource Management
 
