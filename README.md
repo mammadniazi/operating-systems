@@ -1,0 +1,24 @@
+# Operating Systems
+
+Course projects and assignments for
+Operating Systems at the University of Tehran.
+
+## Projects
+
+### Laboratory Projects
+- Lab 01: Introduction to xv6
+- Lab 02: Coming soon
+- Lab 03: Process Scheduling
+- Lab 04: Synchronization
+
+### Computer Assignments
+- CA 01: Linux System Calls
+- CA 02: Process Pipeline
+- CA 03: Cloud Resource Management
+
+## Author
+
+Mohammad Niyazi
+
+Computer Engineering Student
+University of Tehran
